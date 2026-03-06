@@ -69,10 +69,6 @@ DeviceLogonEvents
 < Query No Results >
 ```
 ----
-# 📊 Review of Legitimate Login Activity
-Review of the last 30 days of authentication logs identified nine (9) successful remote/network logons, all attributed to the assigned user of the system. No successful logons from unauthorized accounts were observed. The source IP addresses and login timestamps were also consistent with the user’s known work schedule and typical network location, indicating no evidence of brute-force activity or unauthorized access.+
-
-
 
 ```kql 
 DeviceLogonEvents
