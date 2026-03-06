@@ -69,16 +69,6 @@ DeviceLogonEvents
 < Query No Results >
 ```
 ----
-
-```kql 
-DeviceLogonEvents
-| where DeviceName == "xj11"
-| where LogonType == "Network"
-| where ActionType == "LogonFailed"
-| where AccountName == "xj11"
-| summarize count()
-```
-----
 # 🌍 Source IP Validation
 All successful login events for the xj11 account were reviewed to determine whether any originated from unusual or unexpected IP addresses. Each login was confirmed to be from a known and expected source, with no anomalous locations identified.
 
